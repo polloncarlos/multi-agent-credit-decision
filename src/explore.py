@@ -69,7 +69,10 @@ def pair_scan(
     """
     data = df[fields].assign(grupo=group.values)
     n = data["grupo"].value_counts()
-    alvos = [g for g in n.index if g != "originado"]
+    alvos = []
+    for g in n.index:
+        if g != "originado":
+            alvos.append(g)
 
     # 1. Lift de cada campo sozinho, usado depois para medir o ganho do par
     lift_sozinho = {}
