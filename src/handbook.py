@@ -18,7 +18,7 @@ HANDBOOK = {
     # Versões antigas, do arquivo histórico do HUD (período dos empréstimos da NSMO).
     # A de 12/2016 vigorou até 03/2019; o arquivo não tem versões de 2017 e 2018.
     "2016_12": HANDBOOK_DIR / "HB-4000-1-2016-12-30.pdf",
-    "2019_03":HANDBOOK_DIR / "HB-4000-1-2019-03-27.pdf",
+    "2019_03": HANDBOOK_DIR / "HB-4000-1-2019-03-27.pdf",
     "2019_07": HANDBOOK_DIR / "HB-4000-1-2019-07-10.pdf",
     "2019_08": HANDBOOK_DIR / "HB-4000-1-2019-08-14.pdf",
     "2019_10": HANDBOOK_DIR / "HB-4000-1-2019-10-24.pdf",
@@ -28,19 +28,25 @@ HANDBOOK = {
     "update_18": HANDBOOK_DIR / "40001-hsgh-Update-18.pdf",  # publicado 2026-08-12
 }
 
+# Todo PDF que `pages` pode abrir: as versões acima e o glossário da Update 18, que é
+# outro documento (usado no índice da norma). Fica fora de HANDBOOK porque os
+# notebooks percorrem HANDBOOK esperando só versões do Handbook.
+PDF_FILES = HANDBOOK.copy()
+PDF_FILES["update_18_glossary"] = HANDBOOK_DIR / "40001-hsgh-Update-18-Glossary.pdf"
+
 # Cabeçalho de página das versões de 2016 a 2020, que _body não remove.
 OLD_HEADER = r"II\. ORIGINATION THROUGH .*? specific sections’ effective dates "
 
 
-@lru_cache(maxsize=9)
+@lru_cache(maxsize=10)
 def pages(version: str = "update_18") -> tuple[str, ...]:
     """Texto de todas as páginas do PDF, na ordem (lido do cache em disco se existir)."""
-    cache_file = HANDBOOK[version].with_suffix(".pages.json")
+    cache_file = PDF_FILES[version].with_suffix(".pages.json")
     if cache_file.exists():
         texts = json.loads(cache_file.read_text(encoding="utf-8"))
         return tuple(texts)
 
-    reader = PdfReader(HANDBOOK[version])
+    reader = PdfReader(PDF_FILES[version])
     texts = []
     for page in reader.pages:
         texts.append(page.extract_text() or "")
@@ -69,7 +75,7 @@ def find_section(heading: str, version: str = "update_18") -> tuple[int, str]:
 
 
 def excerpt(text: str, start: str, end: str | None = None) -> str:
-    """Trecho de `text` entre as linhas que começam com `start` e `end`."""
+    """Trecho de `text` da primeira ocorrência de `start` até a de `end` depois dela."""
     i = text.index(start)
     if end:
         j = text.index(end, i)

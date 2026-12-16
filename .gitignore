@@ -5,6 +5,9 @@ chroma_db/
 data/raw/**/*.csv
 data/raw/**/*.part
 
+# Texto extraído do PDF do Handbook, recriado pelo src/handbook.py na primeira leitura.
+data/raw/handbook/*.pages.json
+
 # Cópias locais de versões antigas
 backup/
 
