@@ -1,5 +1,9 @@
-# Embeddings
+# Embeddings e reranking (notebook 03)
 sentence-transformers==3.0.1
+transformers==4.57.6
+
+# Teste estatístico da H1 (notebook 03)
+scipy==1.15.3
 
 # Vector store
 chromadb==0.5.3
