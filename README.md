@@ -4,9 +4,6 @@ Sistema multi-agente que recomendaria a decisão de um pedido de financiamento i
 (Federal Housing Administration) em análise manual, citando a seção do HUD Handbook 4000.1 que
 sustenta cada recomendação.
 
-> Projeto de portfólio em construção. O entendimento dos dados terminou, e a próxima fase é a
-> preparação. Não serve para decisão real de crédito.
-
 ## O problema
 
 Nos Estados Unidos, o FHA é o órgão do governo que dá seguro a financiamentos imobiliários
@@ -58,8 +55,7 @@ As regras do Handbook implementadas em código servem de teto. Também serão me
 Os pedidos são divididos uma única vez, com semente fixa, em um grupo de ajuste, onde o prompt
 pode ser mexido à vontade, e um grupo da nota final, rodado uma vez só no fim. O sorteio mantém
 a proporção de cada finalidade do pedido (compra, refinanciamento com ou sem saque), porque a
-chance de negativa muda muito entre elas. Se a regra fixa empatar com o agente ou vencê-lo, esse
-será o resultado reportado.
+chance de negativa muda muito entre elas.
 
 ## Dados e norma
 
@@ -81,20 +77,26 @@ O projeto segue as fases do CRISP-DM.
   publicado no HMDA só separa com clareza negados e aprovados acima de 60%. Abaixo disso, a
   decisão depende de campos que a base não traz, como score, reserva e histórico de crédito. Por
   isso a avaliação é reportada por faixa.
-- [ ] Preparação dos dados: seleção dos pedidos, separação dos dois grupos, divisão do Handbook
-  por seção e geração dos embeddings.
+- [x] Preparação dos dados ([notebook 02](notebooks/02_data_preparation.ipynb) e
+  [notebook 03](notebooks/03_norm_index.ipynb)): o 02 seleciona os pedidos, separa o grupo de
+  ajuste do grupo da nota final e calcula a resposta esperada pela norma. O 03 divide o Handbook
+  em 990 trechos, gera os embeddings e monta o índice no Chroma. A busca da norma trouxe a seção
+  certa entre os 5 primeiros trechos em 37 de 40 perguntas que não foram usadas para ajustá-la.
 - [ ] Modelagem: arquitetura multi-agente com tool-use. O framework de orquestração (LangGraph ou
   CrewAI) será escolhido nessa fase.
 - [ ] Avaliação.
 - [ ] Implantação: API em FastAPI e interface em Streamlit.
 
-Stack prevista: Python 3.10, pandas, pypdf para ler o Handbook, Chroma ou FAISS como base
+Stack: Python 3.10, pandas, pypdf para ler o Handbook, sentence-transformers com os modelos
+locais `bge-large-en-v1.5` (embeddings) e `bge-reranker-base` (reordenação), Chroma como base
 vetorial, LLM via Groq, FastAPI e Streamlit.
 
 ## Estrutura do repositório
 
 ```
-src/        funções reutilizáveis (leitura das bases, regras do Handbook em código)
+src/        funções reutilizáveis (leitura das bases, regras do Handbook em código,
+            trechos e busca da norma)
+tests/      testes das funções do src/, um arquivo para cada arquivo
 notebooks/  notebooks numerados por fase
 data/       dados brutos e processados
 api/        API em FastAPI (a construir)
