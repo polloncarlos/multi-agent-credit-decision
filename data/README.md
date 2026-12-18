@@ -1,7 +1,8 @@
 # Dados
 
-Os notebooks leem os arquivos em parquet desta pasta, então não é preciso baixar nada para
-rodá-los. Os CSV originais passam do limite de tamanho do GitHub e ficam fora do repositório.
+Os notebooks leem os arquivos desta pasta (os parquet, os PDFs do Handbook e os CSV da prova
+da busca), então não é preciso baixar nenhum dado para rodá-los. Os CSV originais do HMDA e
+da NSMO passam do limite de tamanho do GitHub e ficam fora do repositório.
 Cada parquet guarda todas as linhas do CSV de origem, só com as colunas que o projeto usa.
 
 ## HMDA (Home Mortgage Disclosure Act)
@@ -40,19 +41,42 @@ FHFA. Para refazê-lo, salvar o CSV e os termos em `raw/nsmo/` (ou na pasta indi
 > accuracy, or timeliness of the data, or analyses derived from these data after the data
 > has been retrieved from FHFA.gov.
 
+## HUD Handbook 4000.1
+
+- Arquivos: `raw/handbook/40001-hsgh-Update-18.pdf` e o glossário da mesma versão,
+  `raw/handbook/40001-hsgh-Update-18-Glossary.pdf`.
+- Fonte: Update 18 do Handbook 4000.1 do HUD (Department of Housing and Urban
+  Development), publicada em 12/08/2026 e baixada à mão do site do HUD.
+- Licença: domínio público.
+
 ## Arquivos preparados (`processed/`)
 
-Gerados pelo notebook `02_data_preparation.ipynb` a partir dos arquivos de `raw/`.
+Gerados pelos notebooks `02_data_preparation.ipynb` e `03_norm_index.ipynb` a partir dos
+arquivos de `raw/`.
 
 - `hmda_casos.parquet`: os 938.903 pedidos do HMDA que ficam na avaliação, com as
   marcações e a resposta esperada pela norma.
 - `nsmo_casos.parquet`: os 718 financiamentos FHA da NSMO com DTI de 44% a 50%.
 - `conjuntos_fixos.parquet`: os 44 casos separados para regressão de prompt, demo e
   checagem à parte (38 do HMDA e 6 da NSMO).
+- `norma_trechos.parquet` (notebook 03): os 990 trechos do índice da norma, com as
+  etiquetas e o vetor de cada um, de onde o Chroma é remontado.
 
-Dois desses arquivos têm dado da NSMO, por isso a pasta leva uma cópia dos termos de uso
-(`processed/nsmo_terms_of_service.pdf`). Valem as mesmas regras e o mesmo aviso da FHFA
-descritos acima.
+## Prova da busca na norma (notebook 03)
+
+- `perguntas_busca.csv`: as 80 perguntas da prova, escritas em dois lotes de 40 e
+  revisadas contra o PDF. Cada uma vem em dois estilos (curta e descritiva), com a seção do
+  Handbook que a responde (seções 6.1 e 6.2).
+- `rerank_ajuste.csv`: em que posição a seção certa apareceu em cada configuração de
+  reranking, nas 40 perguntas de ajuste (seção 6.6).
+- `rerank_tempo.csv`: quantos segundos cada reranker leva para reordenar 20 trechos, na
+  placa de vídeo e no processador (seção 6.6).
+- `busca_finais.csv`: a rodada única nas 40 perguntas finais, com a posição da seção certa
+  e os 5 trechos trazidos por cada versão da busca (seção 7.2). É dele que sai o 37 de 40.
+
+Os três arquivos de resultado foram gravados por scripts rodados uma vez, fora do notebook,
+para que ele não precise carregar os modelos de reranking a cada execução. O notebook só lê
+esses arquivos.
 
 ## Aviso
 

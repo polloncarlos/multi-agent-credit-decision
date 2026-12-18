@@ -1,0 +1,5 @@
+reranker,dispositivo,trechos reordenados,segundos
+bge-reranker-base,placa de vídeo,20,0.7
+bge-reranker-base,processador (2 núcleos),20,10.6
+bge-reranker-large,placa de vídeo,20,2.3
+bge-reranker-large,processador (2 núcleos),20,40.1

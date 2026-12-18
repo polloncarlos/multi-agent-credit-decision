@@ -1,0 +1,401 @@
+config,estilo,lote,pergunta_id,posicao
+sem reranking,curta,1,1,2
+sem reranking,curta,1,2,5
+sem reranking,curta,1,6,1
+sem reranking,curta,1,7,1
+sem reranking,curta,1,8,1
+sem reranking,curta,1,11,2
+sem reranking,curta,1,13,1
+sem reranking,curta,1,15,1
+sem reranking,curta,1,16,11
+sem reranking,curta,1,19,18
+sem reranking,curta,1,21,6
+sem reranking,curta,1,23,2
+sem reranking,curta,1,25,1
+sem reranking,curta,1,27,3
+sem reranking,curta,1,29,2
+sem reranking,curta,1,30,1
+sem reranking,curta,1,31,6
+sem reranking,curta,1,35,1
+sem reranking,curta,1,37,1
+sem reranking,curta,1,40,1
+sem reranking,curta,2,43,2
+sem reranking,curta,2,44,18
+sem reranking,curta,2,47,1
+sem reranking,curta,2,49,1
+sem reranking,curta,2,50,3
+sem reranking,curta,2,51,1
+sem reranking,curta,2,53,2
+sem reranking,curta,2,55,1
+sem reranking,curta,2,56,1
+sem reranking,curta,2,58,1
+sem reranking,curta,2,60,1
+sem reranking,curta,2,63,1
+sem reranking,curta,2,64,1
+sem reranking,curta,2,66,4
+sem reranking,curta,2,69,1
+sem reranking,curta,2,70,1
+sem reranking,curta,2,73,2
+sem reranking,curta,2,75,8
+sem reranking,curta,2,77,2
+sem reranking,curta,2,80,1
+sem reranking,descritiva,1,1,1
+sem reranking,descritiva,1,2,1
+sem reranking,descritiva,1,6,1
+sem reranking,descritiva,1,7,2
+sem reranking,descritiva,1,8,1
+sem reranking,descritiva,1,11,1
+sem reranking,descritiva,1,13,7
+sem reranking,descritiva,1,15,2
+sem reranking,descritiva,1,16,11
+sem reranking,descritiva,1,19,2
+sem reranking,descritiva,1,21,
+sem reranking,descritiva,1,23,12
+sem reranking,descritiva,1,25,1
+sem reranking,descritiva,1,27,1
+sem reranking,descritiva,1,29,1
+sem reranking,descritiva,1,30,1
+sem reranking,descritiva,1,31,6
+sem reranking,descritiva,1,35,2
+sem reranking,descritiva,1,37,1
+sem reranking,descritiva,1,40,1
+sem reranking,descritiva,2,43,1
+sem reranking,descritiva,2,44,14
+sem reranking,descritiva,2,47,1
+sem reranking,descritiva,2,49,5
+sem reranking,descritiva,2,50,1
+sem reranking,descritiva,2,51,1
+sem reranking,descritiva,2,53,1
+sem reranking,descritiva,2,55,1
+sem reranking,descritiva,2,56,1
+sem reranking,descritiva,2,58,1
+sem reranking,descritiva,2,60,
+sem reranking,descritiva,2,63,1
+sem reranking,descritiva,2,64,3
+sem reranking,descritiva,2,66,2
+sem reranking,descritiva,2,69,2
+sem reranking,descritiva,2,70,2
+sem reranking,descritiva,2,73,1
+sem reranking,descritiva,2,75,1
+sem reranking,descritiva,2,77,1
+sem reranking,descritiva,2,80,7
+bge-reranker-base em 20,curta,1,1,1
+bge-reranker-base em 30,curta,1,1,1
+bge-reranker-base em 20,curta,1,2,2
+bge-reranker-base em 30,curta,1,2,2
+bge-reranker-base em 20,curta,1,6,1
+bge-reranker-base em 30,curta,1,6,1
+bge-reranker-base em 20,curta,1,7,1
+bge-reranker-base em 30,curta,1,7,1
+bge-reranker-base em 20,curta,1,8,1
+bge-reranker-base em 30,curta,1,8,1
+bge-reranker-base em 20,curta,1,11,2
+bge-reranker-base em 30,curta,1,11,2
+bge-reranker-base em 20,curta,1,13,1
+bge-reranker-base em 30,curta,1,13,1
+bge-reranker-base em 20,curta,1,15,5
+bge-reranker-base em 30,curta,1,15,5
+bge-reranker-base em 20,curta,1,16,20
+bge-reranker-base em 30,curta,1,16,30
+bge-reranker-base em 20,curta,1,19,10
+bge-reranker-base em 30,curta,1,19,11
+bge-reranker-base em 20,curta,1,21,7
+bge-reranker-base em 30,curta,1,21,9
+bge-reranker-base em 20,curta,1,23,1
+bge-reranker-base em 30,curta,1,23,1
+bge-reranker-base em 20,curta,1,25,1
+bge-reranker-base em 30,curta,1,25,1
+bge-reranker-base em 20,curta,1,27,5
+bge-reranker-base em 30,curta,1,27,5
+bge-reranker-base em 20,curta,1,29,1
+bge-reranker-base em 30,curta,1,29,1
+bge-reranker-base em 20,curta,1,30,1
+bge-reranker-base em 30,curta,1,30,1
+bge-reranker-base em 20,curta,1,31,1
+bge-reranker-base em 30,curta,1,31,1
+bge-reranker-base em 20,curta,1,35,1
+bge-reranker-base em 30,curta,1,35,2
+bge-reranker-base em 20,curta,1,37,1
+bge-reranker-base em 30,curta,1,37,1
+bge-reranker-base em 20,curta,1,40,1
+bge-reranker-base em 30,curta,1,40,1
+bge-reranker-base em 20,curta,2,43,3
+bge-reranker-base em 30,curta,2,43,3
+bge-reranker-base em 20,curta,2,44,6
+bge-reranker-base em 30,curta,2,44,7
+bge-reranker-base em 20,curta,2,47,1
+bge-reranker-base em 30,curta,2,47,1
+bge-reranker-base em 20,curta,2,49,1
+bge-reranker-base em 30,curta,2,49,1
+bge-reranker-base em 20,curta,2,50,5
+bge-reranker-base em 30,curta,2,50,6
+bge-reranker-base em 20,curta,2,51,1
+bge-reranker-base em 30,curta,2,51,1
+bge-reranker-base em 20,curta,2,53,1
+bge-reranker-base em 30,curta,2,53,1
+bge-reranker-base em 20,curta,2,55,1
+bge-reranker-base em 30,curta,2,55,1
+bge-reranker-base em 20,curta,2,56,1
+bge-reranker-base em 30,curta,2,56,1
+bge-reranker-base em 20,curta,2,58,1
+bge-reranker-base em 30,curta,2,58,1
+bge-reranker-base em 20,curta,2,60,1
+bge-reranker-base em 30,curta,2,60,1
+bge-reranker-base em 20,curta,2,63,1
+bge-reranker-base em 30,curta,2,63,1
+bge-reranker-base em 20,curta,2,64,1
+bge-reranker-base em 30,curta,2,64,1
+bge-reranker-base em 20,curta,2,66,2
+bge-reranker-base em 30,curta,2,66,2
+bge-reranker-base em 20,curta,2,69,1
+bge-reranker-base em 30,curta,2,69,1
+bge-reranker-base em 20,curta,2,70,1
+bge-reranker-base em 30,curta,2,70,1
+bge-reranker-base em 20,curta,2,73,1
+bge-reranker-base em 30,curta,2,73,1
+bge-reranker-base em 20,curta,2,75,1
+bge-reranker-base em 30,curta,2,75,1
+bge-reranker-base em 20,curta,2,77,4
+bge-reranker-base em 30,curta,2,77,5
+bge-reranker-base em 20,curta,2,80,2
+bge-reranker-base em 30,curta,2,80,2
+bge-reranker-base em 20,descritiva,1,1,1
+bge-reranker-base em 30,descritiva,1,1,1
+bge-reranker-base em 20,descritiva,1,2,1
+bge-reranker-base em 30,descritiva,1,2,1
+bge-reranker-base em 20,descritiva,1,6,1
+bge-reranker-base em 30,descritiva,1,6,1
+bge-reranker-base em 20,descritiva,1,7,1
+bge-reranker-base em 30,descritiva,1,7,1
+bge-reranker-base em 20,descritiva,1,8,1
+bge-reranker-base em 30,descritiva,1,8,1
+bge-reranker-base em 20,descritiva,1,11,2
+bge-reranker-base em 30,descritiva,1,11,2
+bge-reranker-base em 20,descritiva,1,13,1
+bge-reranker-base em 30,descritiva,1,13,1
+bge-reranker-base em 20,descritiva,1,15,13
+bge-reranker-base em 30,descritiva,1,15,16
+bge-reranker-base em 20,descritiva,1,16,9
+bge-reranker-base em 30,descritiva,1,16,13
+bge-reranker-base em 20,descritiva,1,19,6
+bge-reranker-base em 30,descritiva,1,19,9
+bge-reranker-base em 20,descritiva,1,21,
+bge-reranker-base em 30,descritiva,1,21,
+bge-reranker-base em 20,descritiva,1,23,1
+bge-reranker-base em 30,descritiva,1,23,1
+bge-reranker-base em 20,descritiva,1,25,1
+bge-reranker-base em 30,descritiva,1,25,1
+bge-reranker-base em 20,descritiva,1,27,1
+bge-reranker-base em 30,descritiva,1,27,1
+bge-reranker-base em 20,descritiva,1,29,1
+bge-reranker-base em 30,descritiva,1,29,1
+bge-reranker-base em 20,descritiva,1,30,1
+bge-reranker-base em 30,descritiva,1,30,1
+bge-reranker-base em 20,descritiva,1,31,3
+bge-reranker-base em 30,descritiva,1,31,3
+bge-reranker-base em 20,descritiva,1,35,9
+bge-reranker-base em 30,descritiva,1,35,11
+bge-reranker-base em 20,descritiva,1,37,2
+bge-reranker-base em 30,descritiva,1,37,2
+bge-reranker-base em 20,descritiva,1,40,3
+bge-reranker-base em 30,descritiva,1,40,3
+bge-reranker-base em 20,descritiva,2,43,1
+bge-reranker-base em 30,descritiva,2,43,1
+bge-reranker-base em 20,descritiva,2,44,2
+bge-reranker-base em 30,descritiva,2,44,2
+bge-reranker-base em 20,descritiva,2,47,1
+bge-reranker-base em 30,descritiva,2,47,1
+bge-reranker-base em 20,descritiva,2,49,3
+bge-reranker-base em 30,descritiva,2,49,3
+bge-reranker-base em 20,descritiva,2,50,3
+bge-reranker-base em 30,descritiva,2,50,4
+bge-reranker-base em 20,descritiva,2,51,2
+bge-reranker-base em 30,descritiva,2,51,2
+bge-reranker-base em 20,descritiva,2,53,1
+bge-reranker-base em 30,descritiva,2,53,1
+bge-reranker-base em 20,descritiva,2,55,1
+bge-reranker-base em 30,descritiva,2,55,1
+bge-reranker-base em 20,descritiva,2,56,3
+bge-reranker-base em 30,descritiva,2,56,4
+bge-reranker-base em 20,descritiva,2,58,2
+bge-reranker-base em 30,descritiva,2,58,2
+bge-reranker-base em 20,descritiva,2,60,
+bge-reranker-base em 30,descritiva,2,60,
+bge-reranker-base em 20,descritiva,2,63,2
+bge-reranker-base em 30,descritiva,2,63,2
+bge-reranker-base em 20,descritiva,2,64,1
+bge-reranker-base em 30,descritiva,2,64,1
+bge-reranker-base em 20,descritiva,2,66,2
+bge-reranker-base em 30,descritiva,2,66,2
+bge-reranker-base em 20,descritiva,2,69,1
+bge-reranker-base em 30,descritiva,2,69,1
+bge-reranker-base em 20,descritiva,2,70,5
+bge-reranker-base em 30,descritiva,2,70,6
+bge-reranker-base em 20,descritiva,2,73,1
+bge-reranker-base em 30,descritiva,2,73,1
+bge-reranker-base em 20,descritiva,2,75,1
+bge-reranker-base em 30,descritiva,2,75,1
+bge-reranker-base em 20,descritiva,2,77,3
+bge-reranker-base em 30,descritiva,2,77,3
+bge-reranker-base em 20,descritiva,2,80,2
+bge-reranker-base em 30,descritiva,2,80,4
+bge-reranker-large em 20,curta,1,1,1
+bge-reranker-large em 30,curta,1,1,1
+bge-reranker-large em 20,curta,1,2,2
+bge-reranker-large em 30,curta,1,2,2
+bge-reranker-large em 20,curta,1,6,1
+bge-reranker-large em 30,curta,1,6,1
+bge-reranker-large em 20,curta,1,7,1
+bge-reranker-large em 30,curta,1,7,1
+bge-reranker-large em 20,curta,1,8,1
+bge-reranker-large em 30,curta,1,8,1
+bge-reranker-large em 20,curta,1,11,2
+bge-reranker-large em 30,curta,1,11,2
+bge-reranker-large em 20,curta,1,13,1
+bge-reranker-large em 30,curta,1,13,1
+bge-reranker-large em 20,curta,1,15,1
+bge-reranker-large em 30,curta,1,15,1
+bge-reranker-large em 20,curta,1,16,18
+bge-reranker-large em 30,curta,1,16,27
+bge-reranker-large em 20,curta,1,19,12
+bge-reranker-large em 30,curta,1,19,14
+bge-reranker-large em 20,curta,1,21,12
+bge-reranker-large em 30,curta,1,21,14
+bge-reranker-large em 20,curta,1,23,2
+bge-reranker-large em 30,curta,1,23,2
+bge-reranker-large em 20,curta,1,25,1
+bge-reranker-large em 30,curta,1,25,1
+bge-reranker-large em 20,curta,1,27,5
+bge-reranker-large em 30,curta,1,27,5
+bge-reranker-large em 20,curta,1,29,1
+bge-reranker-large em 30,curta,1,29,1
+bge-reranker-large em 20,curta,1,30,1
+bge-reranker-large em 30,curta,1,30,1
+bge-reranker-large em 20,curta,1,31,1
+bge-reranker-large em 30,curta,1,31,1
+bge-reranker-large em 20,curta,1,35,5
+bge-reranker-large em 30,curta,1,35,6
+bge-reranker-large em 20,curta,1,37,1
+bge-reranker-large em 30,curta,1,37,1
+bge-reranker-large em 20,curta,1,40,2
+bge-reranker-large em 30,curta,1,40,2
+bge-reranker-large em 20,curta,2,43,3
+bge-reranker-large em 30,curta,2,43,3
+bge-reranker-large em 20,curta,2,44,3
+bge-reranker-large em 30,curta,2,44,3
+bge-reranker-large em 20,curta,2,47,1
+bge-reranker-large em 30,curta,2,47,1
+bge-reranker-large em 20,curta,2,49,1
+bge-reranker-large em 30,curta,2,49,1
+bge-reranker-large em 20,curta,2,50,5
+bge-reranker-large em 30,curta,2,50,5
+bge-reranker-large em 20,curta,2,51,1
+bge-reranker-large em 30,curta,2,51,1
+bge-reranker-large em 20,curta,2,53,1
+bge-reranker-large em 30,curta,2,53,1
+bge-reranker-large em 20,curta,2,55,1
+bge-reranker-large em 30,curta,2,55,1
+bge-reranker-large em 20,curta,2,56,1
+bge-reranker-large em 30,curta,2,56,1
+bge-reranker-large em 20,curta,2,58,1
+bge-reranker-large em 30,curta,2,58,1
+bge-reranker-large em 20,curta,2,60,1
+bge-reranker-large em 30,curta,2,60,1
+bge-reranker-large em 20,curta,2,63,1
+bge-reranker-large em 30,curta,2,63,1
+bge-reranker-large em 20,curta,2,64,1
+bge-reranker-large em 30,curta,2,64,1
+bge-reranker-large em 20,curta,2,66,2
+bge-reranker-large em 30,curta,2,66,2
+bge-reranker-large em 20,curta,2,69,1
+bge-reranker-large em 30,curta,2,69,1
+bge-reranker-large em 20,curta,2,70,1
+bge-reranker-large em 30,curta,2,70,1
+bge-reranker-large em 20,curta,2,73,1
+bge-reranker-large em 30,curta,2,73,1
+bge-reranker-large em 20,curta,2,75,1
+bge-reranker-large em 30,curta,2,75,1
+bge-reranker-large em 20,curta,2,77,1
+bge-reranker-large em 30,curta,2,77,1
+bge-reranker-large em 20,curta,2,80,1
+bge-reranker-large em 30,curta,2,80,1
+bge-reranker-large em 20,descritiva,1,1,1
+bge-reranker-large em 30,descritiva,1,1,1
+bge-reranker-large em 20,descritiva,1,2,1
+bge-reranker-large em 30,descritiva,1,2,1
+bge-reranker-large em 20,descritiva,1,6,2
+bge-reranker-large em 30,descritiva,1,6,2
+bge-reranker-large em 20,descritiva,1,7,4
+bge-reranker-large em 30,descritiva,1,7,4
+bge-reranker-large em 20,descritiva,1,8,2
+bge-reranker-large em 30,descritiva,1,8,2
+bge-reranker-large em 20,descritiva,1,11,1
+bge-reranker-large em 30,descritiva,1,11,1
+bge-reranker-large em 20,descritiva,1,13,1
+bge-reranker-large em 30,descritiva,1,13,1
+bge-reranker-large em 20,descritiva,1,15,7
+bge-reranker-large em 30,descritiva,1,15,10
+bge-reranker-large em 20,descritiva,1,16,7
+bge-reranker-large em 30,descritiva,1,16,11
+bge-reranker-large em 20,descritiva,1,19,8
+bge-reranker-large em 30,descritiva,1,19,8
+bge-reranker-large em 20,descritiva,1,21,
+bge-reranker-large em 30,descritiva,1,21,
+bge-reranker-large em 20,descritiva,1,23,1
+bge-reranker-large em 30,descritiva,1,23,1
+bge-reranker-large em 20,descritiva,1,25,1
+bge-reranker-large em 30,descritiva,1,25,1
+bge-reranker-large em 20,descritiva,1,27,1
+bge-reranker-large em 30,descritiva,1,27,1
+bge-reranker-large em 20,descritiva,1,29,1
+bge-reranker-large em 30,descritiva,1,29,1
+bge-reranker-large em 20,descritiva,1,30,1
+bge-reranker-large em 30,descritiva,1,30,1
+bge-reranker-large em 20,descritiva,1,31,1
+bge-reranker-large em 30,descritiva,1,31,1
+bge-reranker-large em 20,descritiva,1,35,3
+bge-reranker-large em 30,descritiva,1,35,4
+bge-reranker-large em 20,descritiva,1,37,1
+bge-reranker-large em 30,descritiva,1,37,1
+bge-reranker-large em 20,descritiva,1,40,4
+bge-reranker-large em 30,descritiva,1,40,4
+bge-reranker-large em 20,descritiva,2,43,1
+bge-reranker-large em 30,descritiva,2,43,1
+bge-reranker-large em 20,descritiva,2,44,1
+bge-reranker-large em 30,descritiva,2,44,1
+bge-reranker-large em 20,descritiva,2,47,1
+bge-reranker-large em 30,descritiva,2,47,1
+bge-reranker-large em 20,descritiva,2,49,2
+bge-reranker-large em 30,descritiva,2,49,2
+bge-reranker-large em 20,descritiva,2,50,1
+bge-reranker-large em 30,descritiva,2,50,1
+bge-reranker-large em 20,descritiva,2,51,2
+bge-reranker-large em 30,descritiva,2,51,2
+bge-reranker-large em 20,descritiva,2,53,1
+bge-reranker-large em 30,descritiva,2,53,1
+bge-reranker-large em 20,descritiva,2,55,1
+bge-reranker-large em 30,descritiva,2,55,1
+bge-reranker-large em 20,descritiva,2,56,6
+bge-reranker-large em 30,descritiva,2,56,8
+bge-reranker-large em 20,descritiva,2,58,1
+bge-reranker-large em 30,descritiva,2,58,1
+bge-reranker-large em 20,descritiva,2,60,
+bge-reranker-large em 30,descritiva,2,60,
+bge-reranker-large em 20,descritiva,2,63,2
+bge-reranker-large em 30,descritiva,2,63,2
+bge-reranker-large em 20,descritiva,2,64,1
+bge-reranker-large em 30,descritiva,2,64,1
+bge-reranker-large em 20,descritiva,2,66,4
+bge-reranker-large em 30,descritiva,2,66,4
+bge-reranker-large em 20,descritiva,2,69,1
+bge-reranker-large em 30,descritiva,2,69,1
+bge-reranker-large em 20,descritiva,2,70,2
+bge-reranker-large em 30,descritiva,2,70,2
+bge-reranker-large em 20,descritiva,2,73,1
+bge-reranker-large em 30,descritiva,2,73,1
+bge-reranker-large em 20,descritiva,2,75,1
+bge-reranker-large em 30,descritiva,2,75,1
+bge-reranker-large em 20,descritiva,2,77,3
+bge-reranker-large em 30,descritiva,2,77,3
+bge-reranker-large em 20,descritiva,2,80,1
+bge-reranker-large em 30,descritiva,2,80,1
